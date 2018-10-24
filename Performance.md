@@ -31,3 +31,14 @@ Most likely closer to that of the stats of my local pc.
 | Retrieving snap from SQLite | 0.5 - 2.0 seconds              |
 | Retrieving snap from MySQL  | **Missing**                    |
 | Pasting/building the Snap   | 4.0 - 6.0 seconds              |  
+<br>
+
+## Storage requirements  
+Snapchat requires a decent storage capacity as snaps can take up quite some space when many are stored. If you are with a hosting provider this should not be an issue. Below are listed a few approximations on snap sizes. Please keep this in mind when selecting **range** in the config.yml. *I recommend 125 or less. Preferably 100.*  
+
+| Terrain        | Range | Size                          |
+| -------------- | ----- | ----------------------------- |
+| Normal terrain | 150   | Approximately 1 MB per Snap   |
+| Normal terrain | 75    | Approximately 200 KB per Snap |
+| Flat terrain   | 150   | Approximately 100 KB per Snap |
+| Flat terrain   | 75    | Approximately 40 KB per Snap  |
