@@ -1,0 +1,17 @@
+[![Click to go to Spigot!](https://i.imgur.com/OcUazH3.png)](Missing)
+
+**Snapchat** is a Minecraft plugin implementation of the Social Media Platform Snapchat.
+
+The plugin can be found here or by clicking on the banner above.  
+&nbsp;
+&nbsp;
+
+## Pages
+* [Installation](https://github.com/Benz56/Snapchat/wiki/Installation)
+* [Commands & Permissions](https://github.com/Benz56/PocketGames/wiki/Commands&Permissions)
+* [Performance](https://github.com/Benz56/PocketGames/wiki/Performance)
+
+&nbsp;
+&nbsp;
+
+[![Click to join!](https://i.imgur.com/fKD8aDP.png)](https://discordapp.com/invite/8YVeFHe)
