@@ -10,6 +10,7 @@ The plugin can be found here or by clicking on the banner above.
 * [Installation](https://github.com/Benz56/Snapchat/wiki/Installation)
 * [Commands & Permissions](https://github.com/Benz56/Snapchat/wiki/Commands&Permissions)
 * [Performance](https://github.com/Benz56/Snapchat/wiki/Performance)
+* [Versions](https://github.com/Benz56/Snapchat/wiki/Versions)
 
 &nbsp;
 &nbsp;
