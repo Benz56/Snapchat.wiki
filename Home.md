@@ -8,8 +8,8 @@ The plugin can be found here or by clicking on the banner above.
 
 ## Pages
 * [Installation](https://github.com/Benz56/Snapchat/wiki/Installation)
-* [Commands & Permissions](https://github.com/Benz56/PocketGames/wiki/Commands&Permissions)
-* [Performance](https://github.com/Benz56/PocketGames/wiki/Performance)
+* [Commands & Permissions](https://github.com/Benz56/Snapchat/wiki/Commands&Permissions)
+* [Performance](https://github.com/Benz56/Snapchat/wiki/Performance)
 
 &nbsp;
 &nbsp;
