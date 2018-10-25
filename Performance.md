@@ -20,7 +20,7 @@ Most likely closer to that of the stats of my local pc.
 | Statistic                   | Time                           |
 | --------------------------- | ------------------------------ |
 | Retrieving snap from SQLite | Instant (Approx 0.005 seconds) |
-| Retrieving snap from MySQL  | **Missing**                    |
+| Retrieving snap from MySQL  | 0.5 - 1.5 seconds              |
 | Pasting/building the Snap   | 0.5 - 2.0 seconds              |  
 <br>
 
@@ -29,7 +29,7 @@ Most likely closer to that of the stats of my local pc.
 | Statistic                   | Time                           |
 | --------------------------- | ------------------------------ |
 | Retrieving snap from SQLite | 0.5 - 2.0 seconds              |
-| Retrieving snap from MySQL  | **Missing**                    |
+| Retrieving snap from MySQL  | 0.5 - 2.0                      |
 | Pasting/building the Snap   | 4.0 - 6.0 seconds              |  
 <br>
 
