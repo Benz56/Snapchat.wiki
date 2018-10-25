@@ -1,6 +1,6 @@
 ## Hard Dependencies (Required)
 The below dependenci is required for Snapchat to work.
-* **FastAsyncWorldEdit**  
+* **[FastAsyncWorldEdit](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/)**  
 <br>
 
 ## Soft Dependencies (Optional)
