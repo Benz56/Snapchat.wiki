@@ -1,15 +1,17 @@
-Commands:
-/snapchat help
-/snapchat [open]
+## User Commands  
+*The `snapchat.commands.open` is also needed to show up in the "FriendAdder" interface.*  
 
-/snapchatadmin help
-/snapchatadmin reload
-/snapchatadmin purge <table>
+| Command | Permission | Description | Type |
+| - | - | - | - |
+| `/snapchat help` | `snapchat.commands.help` | Prints an informative help message | `Player/Console` |
+| `/snapchat [open]` | `snapchat.commands.open` | Opens the Snapchat Main Interface/GUI; ***open** is optional* | `Player Only` |  
+<br>
 
+## Admin Commands  
+***All of the below commands require the `snapchat.admin` permission.***  
 
-Permissions:
-snapchat.use
-snapchat.commands.open (Enables user to use Snapchat and be added as friends)
-snapchat.commands.help
-
-snapchat.admin
+| Command | Description | Type |
+| - | - | - |
+| `/snapchatadmin [help]` <img width=380/> | Prints an informative help message; ***help** is optional* | `Player/Consoe` |
+| `/snapchatadmin reload` | Reloads all configuration files | `Player/Console` |
+| `/snapchatadmin purge <table>` | Allows you to delete all data in either the `snaps` or `users` database table. Snaps contain all currently stored snaps. Users contains all information regarding each user and their friends and scores. | `Player/Console` |
