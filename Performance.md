@@ -14,7 +14,7 @@ The saved data is retrieved and then pasted to a "grid cell" in the appropriate 
 Depending on your server specifications you can expect something in between these statistics.  
 Most likely closer to that of the stats of my local pc.  
 
-MySQL speed is based on server vs. database physical location.
+MySQL speed is based on server vs. database physical location.  
 <br>
 
 * **Locally on my PC**  
