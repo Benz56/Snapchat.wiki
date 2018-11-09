@@ -1,4 +1,4 @@
-[![Click to go to Spigot!](https://i.imgur.com/OcUazH3.png)](Missing)
+[![Click to go to Spigot!](https://i.imgur.com/OcUazH3.png)](https://www.spigotmc.org/resources/snapchat-minecraft-version-of-the-social-media-platform-1-8-8-1-12-2.62246/)
 
 **Snapchat** is a Minecraft plugin implementation of the Social Media Platform Snapchat.
 
