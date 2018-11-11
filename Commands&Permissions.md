@@ -14,4 +14,10 @@
 | - | - | - |
 | `/snapchatadmin [help]` | Prints an informative help message; ***help** is optional* | `Player/Consoe` |
 | `/snapchatadmin reload` | Reloads all configuration files | `Player/Console` |
-| `/snapchatadmin purge <table>` | Allows you to delete all data in either the `snaps` or `users` database table. Snaps contain all currently stored snaps. Users contains all information regarding each user and their friends and scores. | `Player/Console` |
+| `/snapchatadmin purge <table>` | Allows you to delete all data in either the `snaps` or `users` database table. Snaps contain all currently stored snaps. Users contains all information regarding each user and their friends and scores. | `Player/Console` |  
+<br>
+
+## Other Permissions
+| Permission | Description |
+| - | - |
+| `snapchat.update` | All users with this permission are notified when a new Snapchat version is available on SpigotMc. |
